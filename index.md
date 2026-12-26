@@ -18,7 +18,7 @@ Visualization (Health-informatics), Data Mining and Text Mining.
                   
    - <i>Digital Content</i>  
      - Introduction to Bioinformatics ([Coursera](https://www.coursera.org/learn/bits-introduction-to-bioinformatics)): A Massive Open Online Course (MOOC) with 7,500+ enrolled to date (Nov, 2026)
-     - Introduction to Bioinformatics (iGOT Karmayogi Bharat): a learning platform for civil service officials to enhance their competencies.
+     - Introduction to Bioinformatics ([iGOT Karmayogi Bharat](https://igotkarmayogi.gov.in/#/)): a learning platform for civil service officials to enhance their competencies.
            
    - <i>Teaching Assistant</i>  
      - Advanced Data Mining (Autumn 2014)
