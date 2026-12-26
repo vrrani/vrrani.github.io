@@ -3,15 +3,17 @@
 :root{--bg:#fff;--side:#103f47;--ink:#1c2b2e;--line:#d5e0e1;--link:#0b6b75;--tint:#eef5f5;color-scheme:light}
 @media(prefers-color-scheme:dark){:root{--bg:#10191b;--side:#0b2a30;--ink:#dce7e8;--line:#2a3d41;--link:#72cbd3;--tint:#172427;color-scheme:dark}}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;display:grid;grid-template-columns:minmax(260px,22vw) 1fr}
-aside{background:var(--side);color:#fff;padding:2.5rem 2rem;position:sticky;top:0;height:100vh;overflow:auto}
-aside img{width:150px;border-radius:50%}aside a{color:#bfe8ec}
-h1,h2{font-family:"Source Serif 4",Georgia,serif;line-height:1.2}h1{font-size:1.8rem}
-nav{display:grid;gap:.3rem;margin-top:1.5rem;font-size:1.15rem}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;}
+header{background:var(--side);color:#fff;padding:1rem clamp(1rem,3vw,3.5rem);position:sticky;top:0;z-index:5;display:flex;gap:1.5rem;align-items:center}
+header img{width:130px;height:130px;border-radius:50%;flex:none}header a{color:#bfe8ec}header p{margin:.15rem 0}
+h1,h2{font-family:"Source Serif 4",Georgia,serif;line-height:1.2}h1{font-size:1.8rem;margin:0}
+.links,nav{display:flex;flex-wrap:wrap;gap:.2rem 1.2rem}
+nav{margin-top:.5rem;font-weight:700}
 main{padding:2.5rem clamp(1.25rem,3vw,3.5rem);min-width:0;overflow-wrap:anywhere}
 a{color:var(--link)}
 .intro{font:1.5rem/1.5 "Source Serif 4",Georgia,serif;margin:0 0 2rem}
 h2{font-size:1.9rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-top:2.5rem}
+section{scroll-margin-top:var(--head,180px)}
 section>ul{list-style:none;padding:0;display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr))}
 section>ul>li{background:var(--tint);padding:1.1rem 1.3rem}
 li ul{padding-left:1.1rem}
@@ -20,9 +22,9 @@ li ul{padding-left:1.1rem}
 .publications>ul>li{background:none;padding:0;font-weight:700;font-size:1.2rem;margin-top:1.5rem}
 .publications>ul>li>ul{font:400 1rem/1.55 "Source Sans 3",system-ui,sans-serif;list-style:none;padding:0;display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(min(380px,100%),1fr))}
 .publications>ul>li>ul>li{border-top:1px solid var(--line);padding-top:.7rem}
-@media(max-width:800px){body{display:block}aside{position:static;height:auto}}
+@media(max-width:700px){header{gap:.8rem;font-size:.8rem;line-height:1.4}header img{width:64px;height:64px}h1{font-size:1.15rem}header .dept{display:none}}
 </style></head><body>
-<aside><img src="https://vrrani.github.io/images/Rani_Circle.png" alt="Reddy Rani V"><h1>Reddy Rani V, PhD</h1><p>Assistant Professor<br>Department of Computer Science and Information Systems, BITS Pilani</p><p><a href="mailto:reddy.rani@pilani.bits-pilani.ac.in">reddy.rani@pilani.bits-pilani.ac.in</a></p><p><a href="https://www.linkedin.com/in/ReddyRaniV/">LinkedIn</a><br><a href="https://scholar.google.com/citations?user=D_pNm7QAAAAJ&hl=en">Google Scholar</a><br><a href="https://bits-pilani.irins.org/profile/493757">IRINS</a><br><a href="https://github.com/vrrani">GitHub</a></p><nav><a href="#experience">Experience</a><a href="#education">Education</a><a href="#publications">Publications</a></nav></aside>
+<header><img src="https://vrrani.github.io/images/Rani_Circle.png" alt="Reddy Rani V"><div><h1>Reddy Rani V, PhD</h1><p>Assistant Professor<span class="dept">, Department of Computer Science and Information Systems, BITS Pilani</span></p><p><a href="mailto:reddy.rani@pilani.bits-pilani.ac.in">reddy.rani@pilani.bits-pilani.ac.in</a></p><p class="links"><a href="https://www.linkedin.com/in/ReddyRaniV/">LinkedIn</a><a href="https://scholar.google.com/citations?user=D_pNm7QAAAAJ&hl=en">Google Scholar</a><a href="https://bits-pilani.irins.org/profile/493757">IRINS</a><a href="https://github.com/vrrani">GitHub</a></p><nav><a href="#experience">Experience</a><a href="#education">Education</a><a href="#publications">Publications</a></nav></div></header>
 <main><div class="intro"><p>My research interests are Biomedical Data Analysis, Bioinformatics, Neuroinformatics, Data Visualization, Information
 Visualization (Health-informatics), Data Mining and Text Mining.</p>
 </div><section id="experience" class="experience"><h2>Experience</h2><ul>
@@ -150,4 +152,4 @@ Visualization (Health-informatics), Data Mining and Text Mining.</p>
 </ul>
 <!-- p style="font-size:11px">Page template forked from <a href="https://github.com/evanca/quick-portfolio">evanca</a></p -->
 <!-- Remove above link if you don't want to attibute -->
-</section></main></body></html>
+</section></main><script>const h=document.querySelector("header"),f=()=>document.documentElement.style.setProperty("--head",h.offsetHeight+"px");addEventListener("resize",f);addEventListener("load",f)</script></body></html>
