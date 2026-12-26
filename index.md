@@ -17,7 +17,7 @@ Visualization (Health-informatics), Data Mining and Text Mining.
      - Software Testing Methodologies
                   
    - <i>Digital Content</i>  
-     - Introduction to Bioinformatics ([Coursera](https://www.coursera.org/learn/bits-introduction-to-bioinformatics): A Massive Open Online Course (MOOC) with 7,500+ enrolled to date (Nov, 2026)
+     - Introduction to Bioinformatics ([Coursera](https://www.coursera.org/learn/bits-introduction-to-bioinformatics)): A Massive Open Online Course (MOOC) with 7,500+ enrolled to date (Nov, 2026)
      - Introduction to Bioinformatics (iGOT Karmayogi Bharat): a learning platform for civil service officials to enhance their competencies.
            
    - <i>Teaching Assistant</i>  
