@@ -29,7 +29,7 @@ body h1{font-size:22pt!important}
 body h2{font-size:20pt!important}
 body section>ul>li>b,body .publications>ul>li{font-size:16pt!important}
 header img{width:170px;height:170px;object-fit:cover}
-@media(max-width:700px){header img{width:90px;height:90px}}
+@media(max-width:700px){header img{width:90px;height:90px}}   
 
 header{padding-left:8vw;padding-right:8vw}
 main{padding-left:8vw;padding-right:8vw}
